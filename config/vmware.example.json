@@ -1,0 +1,9 @@
+{
+  "vmrun": "C:\\Program Files\\VMware\\VMware Workstation\\vmrun.exe",
+  "vms": {
+    "1": "C:\\VMs\\Rocky 1\\Rocky 1.vmx",
+    "2": "C:\\VMs\\Rocky 2\\Rocky 2.vmx",
+    "3": "C:\\VMs\\Rocky 3\\Rocky 3.vmx",
+    "4": "C:\\VMs\\Rocky 4\\Rocky 4.vmx"
+  }
+}

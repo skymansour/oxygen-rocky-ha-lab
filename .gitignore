@@ -1,0 +1,33 @@
+# Runtime credentials and private local inventory
+*.local.json
+credentials.json
+credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+# VM data and backups
+*.vmx
+*.vmdk
+*.vmem
+*.vmsn
+*.nvram
+*.lck
+*.ova
+*.ovf
+*.sql
+*.sql.gz
+*.sql.gz.sha256
+*.bak
+# Private logs and scratch
+*.log
+logs/
+private/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+Thumbs.db

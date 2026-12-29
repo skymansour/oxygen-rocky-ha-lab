@@ -1,0 +1,18 @@
+test_duplicate (test_bonding.Test.test_duplicate) ... ok
+test_ip_guard (test_bonding.Test.test_ip_guard) ... ok
+test_mac_order (test_bonding.Test.test_mac_order) ... ok
+test_pending_mac (test_bonding.Test.test_pending_mac) ... ok
+test_ssh_scope (test_bonding.Test.test_ssh_scope) ... ===== Rocky 2: configure via 192.168.119.102 =====
+ok
+test_wrong_net (test_bonding.Test.test_wrong_net) ... ok
+test_alert_provisioning (test_public_config.TestPublicConfig.test_alert_provisioning) ... ok
+test_example_inventory (test_public_config.TestPublicConfig.test_example_inventory) ... ok
+test_password_input_validation (test_public_config.TestPublicConfig.test_password_input_validation) ... ok
+test_reject_duplicate_vm (test_public_config.TestPublicConfig.test_reject_duplicate_vm) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.007s
+
+OK
+
+Expanded guest shell template: bash -n passed (not executed).
